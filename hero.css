@@ -1,0 +1,27 @@
+.download-page{
+    max-width:1200px;
+    margin:170px auto;
+    padding:20px;
+}
+
+.download-card{
+    background:rgba(20,22,35,.75);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:40px;
+    backdrop-filter:blur(20px);
+}
+
+.download-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.download-button{
+    display:inline-block;
+    margin-top:35px;
+    background:#7b5cff;
+    padding:16px 40px;
+    border-radius:14px;
+}

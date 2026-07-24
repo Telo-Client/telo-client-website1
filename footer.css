@@ -1,0 +1,53 @@
+.hero-card{
+
+    animation:floatCard 5s ease-in-out infinite;
+
+}
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+.primary-btn:hover,
+
+.secondary-btn:hover,
+
+.download-card-btn:hover{
+
+    transform:translateY(-4px);
+
+    transition:.3s;
+
+    box-shadow:0 0 25px rgba(123,92,255,.55);
+
+}
+
+.info-card{
+
+    transition:.35s;
+
+}
+
+.info-card:hover{
+
+    transform:scale(1.02);
+
+}
